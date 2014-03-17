@@ -1,0 +1,1 @@
+Welcome to the ruby-c-extension-examples wiki!
